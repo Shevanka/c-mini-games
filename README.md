@@ -19,15 +19,21 @@ Rather than focusing on graphics, each game emphasizes:
 This repository complements the `c-fundamentals` project by demonstrating how basic concepts can be applied in practical scenarios.
 
 ## Folder Structure
+
 ```
 c-mini-games/
 ├── math-quiz/
-│ ├── math_quiz.c
-│ └── README.md
+│  ├── output/
+│  │  ├── highscore.txt
+│  │  ├── math-quiz.exe
+│  ├── math_quiz.c
+│  └── README.md
 │
 ├── word-guess/
-│ ├── word_guess.c
-│ └── README.md
+│  ├── output/
+│  │  ├── word-guess.exe
+│  ├── word_guess.c
+│  └── README.md
 │
 └── README.md
 ```
@@ -39,6 +45,7 @@ c-mini-games/
 A simple arithmetic quiz game that presents math questions to the user and evaluates their answers.
 
 Concepts demonstrated:
+
 - Control flow (if-else, switch)
 - Loops
 - Functions
@@ -46,6 +53,7 @@ Concepts demonstrated:
 - Basic scoring logic
 
 Typical gameplay:
+
 - User is given a series of math questions
 - Each correct answer increases the score
 - Final score is displayed at the end
@@ -55,6 +63,7 @@ Typical gameplay:
 A terminal-based word guessing game where players attempt to guess a hidden word within a limited number of attempts.
 
 Concepts demonstrated:
+
 - Arrays
 - Strings
 - String comparison
@@ -62,6 +71,7 @@ Concepts demonstrated:
 - Conditional logic
 
 Typical gameplay:
+
 - A word is selected internally
 - User attempts to guess the word
 - The game ends when the word is guessed or attempts run out
@@ -69,17 +79,18 @@ Typical gameplay:
 ## How to Compile
 
 General compilation format:
+
 ```
 gcc filename.c -o output
 ./output
 ```
 
 Example:
+
 ```
 gcc math-quiz/math_quiz.c -o math_quiz
 ./math_quiz
 ```
-
 
 ## Coding Style
 
@@ -91,6 +102,7 @@ gcc math-quiz/math_quiz.c -o math_quiz
 ## Repository Purpose
 
 This repository serves as:
+
 - Practice for applying C fundamentals
 - A showcase of logic-based mini projects
 - A stepping stone toward larger system-level programs
